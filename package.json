@@ -1,0 +1,29 @@
+{
+  "name": "@0xmcrdev/brand",
+  "version": "1.0.0",
+  "description": "Official @0xmcrdev Owl-Falcon Hybrid vector logo component and metadata-free brand asset exporter.",
+  "main": "0xmcrdev.tsx",
+  "types": "0xmcrdev.tsx",
+  "files": [
+    "0xmcrdev.tsx",
+    "0xmcrdev.py",
+    "assets/",
+    "exports/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "0xmcrdev",
+    "brand",
+    "logo",
+    "svg",
+    "react",
+    "typescript",
+    "security-researcher"
+  ],
+  "author": "Maheshwar Chandra Roy (@0xmcrdev)",
+  "license": "SEE LICENSE IN LICENSE",
+  "peerDependencies": {
+    "react": ">=18.0.0"
+  }
+}
